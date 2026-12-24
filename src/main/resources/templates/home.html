@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio showcasing projects, skills, and contact information.">
+    <title>My Portfolio</title>
+  	<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="logo" href="home.html" aria-label="Portfolio home">
+                <span class="logo-mark">P</span>
+                <span>Portfolio</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+            <div class="nav-links">
+                <a th:href="@{/home}" class="active">Home</a>
+				<a th:href="@{/about}">About</a>
+				<a th:href="@{/projects}">Projects</a>
+				<a th:href="@{/contact}">Contact</a>
+				<a th:href="@{/dashboard}">Dashboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div>
+                <p class="eyebrow">Welcome to my portfolio</p>
+                <h1>Hi, I'm <span>Your Name.</span></h1>
+                <p class="hero-copy">
+                    I build thoughtful digital experiences and turn ideas into clean,
+                    useful websites. Explore my work, skills, and ways to connect.
+                </p>
+                <div class="actions">
+                    <a class="button button-primary" href="projects.html">View my work <span aria-hidden="true">&rarr;</span></a>
+                    <a class="button" href="contact.html">Get in touch</a>
+                </div>
+            </div>
+            <div class="portrait-wrap" aria-label="Portfolio profile">
+                <div class="portrait">
+                    <span class="portrait-initials">YN</span>
+                </div>
+                <div class="floating-card">
+                    <strong>Open to opportunities</strong>
+                    <span>Available for new projects</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <span>&copy; <span data-year></span> Your Name</span>
+            <span>Designed and built with care.</span>
+        </div>
+    </footer>
+
+   <script th:src="@{/js/script.js}"></script>
+</body>
+</html>

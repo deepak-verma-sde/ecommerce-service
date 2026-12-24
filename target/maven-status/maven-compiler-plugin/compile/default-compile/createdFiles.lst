@@ -1,0 +1,3 @@
+com\shopsphere\ecommerce\configuration\SecurityConfiguration.class
+com\shopsphere\ecommerce\controller\WebPageController.class
+com\shopsphere\ecommerce\EcommerceApplication.class

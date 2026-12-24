@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | My Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+
+            <a class="logo" th:href="@{/}">
+                <span class="logo-mark">P</span>
+                <span>Portfolio</span>
+            </a>
+
+            <button class="menu-button" type="button"
+                    aria-label="Toggle menu" aria-expanded="false">
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+
+            <div class="nav-links">
+                <a th:href="@{/home}" class="active">Home</a>
+                <a th:href="@{/about}">About</a>
+                <a class="active" th:href="@{/projects}">Projects</a>
+                <a th:href="@{/contact}">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <header class="page-heading">
+            <p class="eyebrow">Selected work</p>
+            <h1>Projects with purpose.</h1>
+            <p>
+                A selection of concept projects that demonstrate
+                design thinking and front-end development.
+            </p>
+        </header>
+
+        <section class="projects-grid section">
+
+            <article class="project-card">
+                <div class="project-preview preview-one">Nova</div>
+
+                <div class="project-body">
+                    <h3>Nova Dashboard</h3>
+                    <p>
+                        A clean analytics dashboard for monitoring
+                        activity and key performance indicators.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview preview-two">Atlas</div>
+
+                <div class="project-body">
+                    <h3>Atlas Store</h3>
+                    <p>
+                        A modern storefront concept with clear
+                        navigation and a focused shopping experience.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Responsive</span>
+                        <span class="tag">UI Design</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview preview-three">Bloom</div>
+
+                <div class="project-body">
+                    <h3>Bloom Studio</h3>
+                    <p>
+                        A warm portfolio concept for an independent
+                        creative studio and its featured work.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Branding</span>
+                        <span class="tag">Layout</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <span>&copy; <span data-year></span> Your Name</span>
+            <span>Designed and built with care.</span>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>
