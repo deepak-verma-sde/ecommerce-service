@@ -62,6 +62,7 @@ jobs:
             -p ${{ env.HOST_PORT }}:${{ env.HOST_PORT }} \
             -e KEYCLOAK_CLIENT_SECRET=${{ secrets.KEYCLOAK_CLIENT_SECRET }} \
             -e KEYCLOAK_ISSUER_URI=${{ secrets.KEYCLOAK_ISSUER_URI }} \
+            -e KEYCLOAK_REDIRECT_URI=${{ secrets.KEYCLOAK_REDIRECT_URI }} \
             ${{ secrets.DOCKER_USERNAME}}/${{ env.IMAGE_NAME }}
             
             docker image prune -f
