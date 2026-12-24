@@ -1,6 +1,7 @@
 
 package com.shopsphere.ecommerce.configuration;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -12,6 +13,9 @@ import org.springframework.security.web.SecurityFilterChain;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfiguration {
+	
+    @Value("${ecommerce.base.url}")
+    private String ecommerceBaseUrl;
 
     @Bean
     public SecurityFilterChain securityFilterChain(
@@ -22,7 +26,7 @@ public class SecurityConfiguration {
                 new OidcClientInitiatedLogoutSuccessHandler(
                         clientRegistrationRepository);
 
-        logoutHandler.setPostLogoutRedirectUri("{baseUrl}/home");
+        logoutHandler.setPostLogoutRedirectUri(ecommerceBaseUrl);
 
         http
             .authorizeHttpRequests(auth -> auth
