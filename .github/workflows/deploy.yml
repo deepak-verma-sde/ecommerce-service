@@ -63,6 +63,7 @@ jobs:
             -e KEYCLOAK_CLIENT_SECRET=${{ secrets.KEYCLOAK_CLIENT_SECRET }} \
             -e KEYCLOAK_ISSUER_URI=${{ secrets.KEYCLOAK_ISSUER_URI }} \
             -e KEYCLOAK_REDIRECT_URI=${{ secrets.KEYCLOAK_REDIRECT_URI }} \
+            -e ECOMMERCE_BASE_URL=${{ secrets.ECOMMERCE_BASE_URL }} \
             ${{ secrets.DOCKER_USERNAME}}/${{ env.IMAGE_NAME }}
             
             docker image prune -f
